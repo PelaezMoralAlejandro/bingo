@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    background-color: #020617;
+    color: #B199DB;
+}
+
+h2{
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+#numeros{
+    display: grid;
+    grid-template-columns: repeat(15, 1fr);
+    max-width: 1200px;
+    width: 100%;
+    border: 2px solid #162033;
+    margin-bottom: 40px;
+    background-color: #0F172B;
+}
+
+#numeros div,
+#carton div{
+    border: 1px solid #162033;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    font-weight: bolder;
+}
+
+#carton{
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    max-width: 1000px;
+    width: 100%;
+    border: 2px solid #162033;
+    background-color: #0F172B;
+}
+
+button{
+    margin-top: 15px;
+    padding: 10px 20px;
+    font-size: 1em;
+    color: #ffffff;
+    background-color: #B199DB;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #6e30da;
+}
+
+.tachada{
+    color: #ffffff;
+    background-color: #B199DB;
+    font-weight: bolder;
+}
+
+/* Para que en móvil no se vea mal */
+@media (max-width: 500px){
+    body{
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+
+    #numeros{
+        display: grid;
+        grid-template-columns: repeat(15, 1fr);
+        max-width: 400px;
+        width: 100%;
+        margin-bottom: 20px;
+        
+    }
+
+    #carton{
+        display: grid;
+        grid-template-columns: repeat(9, 1fr);
+        max-width: 320px;
+        width: 100%;
+    }
+}
